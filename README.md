@@ -17,7 +17,7 @@ A professional, production-ready Command-Line Interface (CLI) application for de
 ### From Source
 
 ```bash
-git clone https://github.com/xsscan/xsscan.git
+git clone https://github.com/alanhasn/xsscan.git
 cd xsscan
 pip install -e .
 ```

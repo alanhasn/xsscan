@@ -8,9 +8,10 @@ version = "1.0.0"
 description = "Production-grade CLI tool for detecting Cross-Site Scripting (XSS) vulnerabilities"
 readme = "README.md"
 requires-python = ">=3.8"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
-    {name = "XSScan Team", email = "security@example.com"}
+    {name = "Alan", email = "whoamialan11@gmail.com"},
 ]
 keywords = ["security", "xss", "vulnerability", "scanner", "pentesting"]
 classifiers = [
@@ -18,7 +19,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Information Technology",
     "Topic :: Security",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
@@ -43,10 +43,10 @@ dependencies = [
 xsscan = "xsscan.cli.main:main"
 
 [project.urls]
-Homepage = "https://github.com/xsscan/xsscan"
-Documentation = "https://github.com/xsscan/xsscan#readme"
-Repository = "https://github.com/xsscan/xsscan"
-Issues = "https://github.com/xsscan/xsscan/issues"
+Homepage = "https://github.com/alanhasn/xsscan"
+Documentation = "https://github.com/alanhasn/xsscan#readme"
+Repository = "https://github.com/alanhasn/xsscan"
+Issues = "https://github.com/xsscan/alanhasn/issues"
 
 [tool.setuptools]
 packages = ["xsscan", "xsscan.core", "xsscan.cli", "xsscan.reporting", "xsscan.config"]
