@@ -2,6 +2,10 @@
 
 A professional, production-ready Command-Line Interface (CLI) application for detecting Cross-Site Scripting (XSS) vulnerabilities in web applications.
 
+![PyPI version](https://img.shields.io/pypi/v/xsscan)
+![Python version](https://img.shields.io/pypi/pyversions/xsscan)
+![License](https://img.shields.io/pypi/l/xsscan)
+
 ## 🎯 Features
 
 - **Comprehensive XSS Detection**: Detects reflected and stored XSS vulnerabilities
